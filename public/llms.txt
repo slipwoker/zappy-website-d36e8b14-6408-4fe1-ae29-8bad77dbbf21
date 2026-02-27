@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+PickNgo connects buyers, sellers, and delivery drivers across North Carolina. Get AI-powered pricing, GPS tracking, and escrow protection all in one platform.
+
+### Services
+https://example.com/services
+Explore PickNgo&#39;s complete ecosystem: on demand delivery service, nonprofit job board, room rentals, and marketplace listings with live tracking and secure payments.
+
+### How It Works
+https://example.com/how-it-works
+Discover how PickNgo makes buying, selling, and delivery simple with AI pricing, escrow protection, and real-time GPS tracking for North Carolina customers.
+
+### Contact
+https://example.com/contact
+Ready to transform your delivery experience? Contact PickNgo for on demand delivery service, job posting board access, or partnership opportunities in North Carolina.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
